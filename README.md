@@ -20,7 +20,7 @@
 class Developer:
     name = "Максим"
     role = "Junior Python Developer"
-    city = "Санкт-Петербург"
+    city = "Барнаул"
     stack = ["Python", "Git", "SQL", "Linux"]
     learning = ["Docker", "REST API", "FastAPI"]
-    contact = "you@example.com"
+    contact = "fantamaxs@Mail.ru"
