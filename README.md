@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Привет, я Иван
+# Привет, я Иван 👋
 
-**Разработчик · Учусь, творю, делюсь**
+**Студент IT-направления · Python-разработчик · Из России 🇷🇺**
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ваш_ник)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
@@ -12,41 +12,44 @@
 
 ---
 
-### 🐍 Моя активность в виде змейки
+## 🧭 Обо мне
+
+| | |
+|---|---|
+| 🎓 **Учёба** | Программная инженерия, 2 курс |
+| 💻 **Основной язык** | Python |
+| 🌱 **Изучаю сейчас** | Git, Docker, REST API |
+| 🎯 **Цель на год** | Первый pet-проект в open source |
+| 📫 **Связаться** | you@example.com |
+
+---
+
+## 🛠 Технологии
 
 <div align="center">
 
-![snake gif](https://github.com/ВАШ_НИК/ВАШ_НИК/blob/output/github-contribution-grid-snake-dark.svg)
+| Языки | Инструменты | Веб |
+|-------|-------------|-----|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
 
 </div>
 
 ---
 
-### 🧭 Обо мне
+## 🚀 Проекты
 
-- 🎓 Студент IT-направления
-- 💻 Пишу на **Python** и **JavaScript**
-- 🌱 Изучаю **Git**, **Docker** и **REST API**
-- 📫 Связаться: **you@example.com**
+| Проект | Описание | Стек |
+|--------|----------|------|
+| [**todo-cli**](https://github.com/ВАШ_НИК/todo-cli) | Консольный менеджер задач | Python |
+| [**weather-bot**](https://github.com/ВАШ_НИК/weather-bot) | Telegram-бот с прогнозом погоды | Python, API |
+| [**landing-page**](https://github.com/ВАШ_НИК/landing-page) | Адаптивный лендинг | HTML, CSS |
 
----
-
-### 🛠 Технологии
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</div>
+> Если проектов пока нет — удалите таблицу или замените на «Скоро здесь появятся мои первые проекты».
 
 ---
 
-### 📊 Статистика
+## 📊 Статистика GitHub
 
 <div align="center">
 
