@@ -2,13 +2,13 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=ВАШ_НИК&style=flat-square&color=0e75b6)
 
-# Привет, я Иван
+# Привет, я Максим
 
 **Python-разработчик · Учусь · Люблю open source**
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ваш_ник)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ВАШ_НИК)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Croniec)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fantamaxs@mail.ru)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/oFaN6)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ```python
 class Developer:
-    name = "Иван"
+    name = "Максим"
     role = "Junior Python Developer"
     city = "Санкт-Петербург"
     stack = ["Python", "Git", "SQL", "Linux"]
