@@ -1,21 +1,39 @@
-<h1 align="center">Привет, я <a href="https://ваш-сайт.ру" target="_blank">Иван</a> 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h3 align="center">Студент IT-направления из России 🇷🇺</h3>
+<h1 align="center">Иван Петров</h1>
+<p align="center">
+  <em>Разработчик · Open Source энтузиаст · Санкт-Петербург</em>
+</p>
 
-## О себе
+<p align="center">
+  <a href="https://github.com/ВАШ_НИК?tab=followers">
+    <img alt="Followers" src="https://img.shields.io/github/followers/ВАШ_НИК?style=social">
+  </a>
+  <a href="https://github.com/ВАШ_НИК">
+    <img alt="Stars" src="https://img.shields.io/github/stars/ВАШ_НИК?style=social">
+  </a>
+</p>
 
-- 🎓 Учусь в ...
-- 💻 Изучаю ...
-- 📫 Связаться: ...
+---
 
-## Навыки
+## 🚀 Мои проекты
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+| Проект | Описание | Стек |
+|--------|----------|------|
+| [**todo-cli**](https://github.com/ВАШ_НИК/todo-cli) | Консольный менеджер задач | Python |
+| [**weather-bot**](https://github.com/ВАШ_НИК/weather-bot) | Telegram-бот с прогнозом погоды | Python, API |
+| [**landing-page**](https://github.com/ВАШ_НИК/landing-page) | Адаптивный лендинг | HTML, CSS |
 
-## Статистика
+---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ВАШ_НИК&show_icons=true&theme=radical)
+## 💡 Что я умею
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ВАШ_НИК&layout=compact)
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Иван"
+        self.role = "Junior Python Developer"
+        self.skills = ["Python", "Git", "SQL", "Linux"]
+        self.languages = {"ru": "native", "en": "B1"}
+        self.hobbies = ["open source", "чтение", "бег"]
+
+    def contact(self):
+        return "you@example.com"
