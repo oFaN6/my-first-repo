@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=ВАШ_НИК&style=flat-square&color=0e75b6)
+![Profile views](https://komarev.com/ghpvc/?username=oFaN6&style=flat-square&color=0e75b6)
 
 # Привет, я Максим
 
